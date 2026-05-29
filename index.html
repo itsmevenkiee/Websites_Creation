@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>Munaff Sewing | Premium Industrial Sewing Machine Spare Parts & Attachments</title>
+    <meta name="description" content="Discover premium sewing machine spare parts, rotary hooks, folders, presser feet, and tailoring equipment at Munaff Sewing. High precision parts for Juki, Jack, Brother, Singer and Pegasus.">
+    <meta name="keywords" content="Sewing machine spare parts, Industrial sewing machine, Rotary hook, Feed dog, Presser foot, Munaff Sewing, Juki, Brother, Jack sewing parts">
+    <meta name="author" content="Munaff Sewing">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Main Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Gradient Background Meshes -->
+    <div class="mesh-gradient bg-mesh-1"></div>
+    <div class="mesh-gradient bg-mesh-2"></div>
+    <div class="mesh-gradient bg-mesh-3"></div>
+
+    <!-- Notification Toast -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- Header Navigation -->
+    <header class="main-header glass-panel">
+        <div class="header-container">
+            <a href="#" class="logo" id="logoLink">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-compass-drafting spinner-logo"></i>
+                </div>
+                <span class="logo-text">Munaff <span class="accent-text">Sewing</span></span>
+            </a>
+            
+            <nav class="nav-menu">
+                <a href="#hero" class="nav-link active" data-sec="hero"><i class="fa-solid fa-house"></i> Home</a>
+                <a href="#explorer" class="nav-link" data-sec="explorer"><i class="fa-solid fa-microscope"></i> Part Explorer</a>
+                <a href="#catalog" class="nav-link" data-sec="catalog"><i class="fa-solid fa-gears"></i> Catalog</a>
+                <a href="#rfq" class="nav-link" data-sec="rfq"><i class="fa-solid fa-file-invoice-dollar"></i> RFQ & Bulk</a>
+                <a href="#about" class="nav-link" data-sec="about"><i class="fa-solid fa-circle-info"></i> About Us</a>
+            </nav>
+
+            <div class="header-actions">
+                <button class="icon-btn search-trigger" id="btnToggleSearch" aria-label="Search Spares">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+                <button class="cart-trigger glass-panel" id="btnOpenCart" aria-label="Open Shopping Cart">
+                    <i class="fa-solid fa-basket-shopping"></i>
+                    <span class="cart-count" id="cartCountBadge">0</span>
+                </button>
+                <button class="mobile-menu-btn" id="btnMobileMenu" aria-label="Mobile Navigation">
+                    <i class="fa-solid fa-bars-staggered"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Inline Floating Search Bar -->
+        <div class="dropdown-search-bar glass-panel" id="dropdownSearchBar">
+            <div class="search-inner">
+                <i class="fa-solid fa-magnifying-glass search-icon-inner"></i>
+                <input type="text" id="headerSearchInput" placeholder="Search by Part Number (e.g. 229-21605) or keyword...">
+                <button class="search-close-btn" id="btnCloseSearch"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav-drawer glass-panel" id="mobileDrawer">
+        <div class="drawer-header">
+            <span class="logo-text">Munaff <span class="accent-text">Sewing</span></span>
+            <button class="close-drawer-btn" id="btnCloseDrawer"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <nav class="drawer-links">
+            <a href="#hero" class="drawer-link" data-sec="hero"><i class="fa-solid fa-house"></i> Home</a>
+            <a href="#explorer" class="drawer-link" data-sec="explorer"><i class="fa-solid fa-microscope"></i> Part Explorer</a>
+            <a href="#catalog" class="drawer-link" data-sec="catalog"><i class="fa-solid fa-gears"></i> Catalog</a>
+            <a href="#rfq" class="drawer-link" data-sec="rfq"><i class="fa-solid fa-file-invoice-dollar"></i> RFQ & Bulk</a>
+            <a href="#about" class="drawer-link" data-sec="about"><i class="fa-solid fa-circle-info"></i> About Us</a>
+        </nav>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        
+        <!-- Hero & Finder Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="badge-premium">
+                        <i class="fa-solid fa-circle-check"></i> ISO 9001:2015 Certified Premium Sewing Hardware
+                    </div>
+                    <h1 class="hero-title">
+                        Engineered Precision for <br>
+                        <span class="gradient-text animate-pulse">Flawless Stitching</span>
+                    </h1>
+                    <p class="hero-description">
+                        Munaff Sewing is your ultimate global supplier of high-precision sewing machine spare parts, heavy-duty loopers, shuttle hooks, tailor attachments, and automatic blade assemblies. Serving textile hubs worldwide.
+                    </p>
+                    
+                    <!-- Search Widget -->
+                    <div class="quick-finder-widget glass-panel">
+                        <h3 class="finder-title"><i class="fa-solid fa-filter"></i> Quick Spare Part Locator</h3>
+                        <div class="finder-grid">
+                            <div class="finder-field">
+                                <label for="brandSelect"><i class="fa-solid fa-industry"></i> Machine Brand</label>
+                                <select id="brandSelect">
+                                    <option value="all">All Brands (Juki, Jack, Brother...)</option>
+                                    <option value="juki">Juki</option>
+                                    <option value="brother">Brother</option>
+                                    <option value="jack">Jack</option>
+                                    <option value="pegasus">Pegasus</option>
+                                    <option value="singer">Singer</option>
+                                </select>
+                            </div>
+                            
+                            <div class="finder-field">
+                                <label for="machineTypeSelect"><i class="fa-solid fa-screwdriver-wrench"></i> Machine Type</label>
+                                <select id="machineTypeSelect">
+                                    <option value="all">All Machine Types</option>
+                                    <option value="lockstitch">Single Needle Lockstitch</option>
+                                    <option value="overlock">Overlock / Serger</option>
+                                    <option value="interlock">Interlock / Flatlock</option>
+                                    <option value="buttonhole">Buttonhole & Tacking</option>
+                                    <option value="cutting">Cutting & Fusing</option>
+                                </select>
+                            </div>
+
+                            <div class="finder-field">
+                                <label for="partCategorySelect"><i class="fa-solid fa-puzzle-piece"></i> Part Category</label>
+                                <select id="partCategorySelect">
+                                    <option value="all">All Spare Parts</option>
+                                    <option value="hooks">Hooks & Loopers</option>
+                                    <option value="needles">Needles & Needlebones</option>
+                                    <option value="presser">Presser Feet & Feed Dogs</option>
+                                    <option value="knives">Knives & Blade Trimmers</option>
+                                    <option value="attachments">Folders & Binders</option>
+                                </select>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary btn-search-go" id="btnRunLocator" type="button">
+                            <i class="fa-solid fa-magnifying-glass"></i> Search Parts Catalog
+                        </button>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="floating-metal-part animate-float-1">
+                        <i class="fa-solid fa-dharmachakra part-icon-3d"></i>
+                        <span class="part-label">Rotary Hook Assembly</span>
+                    </div>
+                    <div class="floating-metal-part animate-float-2">
+                        <i class="fa-solid fa-shield part-icon-3d text-cyan"></i>
+                        <span class="part-label">Teflon Presser Foot</span>
+                    </div>
+                    <div class="floating-metal-part animate-float-3">
+                        <i class="fa-solid fa-scissors part-icon-3d text-purple"></i>
+                        <span class="part-label">Thread Trimmer Blade</span>
+                    </div>
+                    
+                    <!-- Decorative Radial Lights -->
+                    <div class="hero-circle-glow"></div>
+                    
+                    <!-- Interactive 3D Frame Graphic Representation -->
+                    <div class="sewing-wireframe-container glass-panel">
+                        <div class="wireframe-header">
+                            <div class="dot red"></div>
+                            <div class="dot yellow"></div>
+                            <div class="dot green"></div>
+                            <span class="wireframe-title">Precision Dialectics Engine</span>
+                        </div>
+                        <div class="wireframe-body">
+                            <div class="oscilloscope">
+                                <span class="wave-line"></span>
+                                <span class="wave-line wave-line-2"></span>
+                            </div>
+                            <div class="metrics-grid">
+                                <div class="metric">
+                                    <span class="m-val">99.8%</span>
+                                    <span class="m-lbl">Steel Purity</span>
+                                </div>
+                                <div class="metric">
+                                    <span class="m-val">&lt;0.01mm</span>
+                                    <span class="m-lbl">Tolerance</span>
+                                </div>
+                                <div class="metric">
+                                    <span class="m-val">2.5M</span>
+                                    <span class="m-lbl">Cycle Rating</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Global Brand Slider -->
+            <div class="brand-slider-container">
+                <p class="brand-title">TRUSTED REPLACEMENT PARTS COMPATIBLE WITH GLOBAL BRANDS</p>
+                <div class="brand-track">
+                    <div class="brand-logo-card">JUKI</div>
+                    <div class="brand-logo-card">BROTHER</div>
+                    <div class="brand-logo-card">JACK</div>
+                    <div class="brand-logo-card">PEGASUS</div>
+                    <div class="brand-logo-card">SIRUBA</div>
+                    <div class="brand-logo-card">SINGER</div>
+                    <div class="brand-logo-card">EASTMAN</div>
+                    <div class="brand-logo-card">YAMATO</div>
+                    <!-- Duplicate for infinite scroll -->
+                    <div class="brand-logo-card">JUKI</div>
+                    <div class="brand-logo-card">BROTHER</div>
+                    <div class="brand-logo-card">JACK</div>
+                    <div class="brand-logo-card">PEGASUS</div>
+                    <div class="brand-logo-card">SIRUBA</div>
+                    <div class="brand-logo-card">SINGER</div>
+                    <div class="brand-logo-card">EASTMAN</div>
+                    <div class="brand-logo-card">YAMATO</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Part Explorer Section -->
+        <section id="explorer" class="explorer-section">
+            <div class="section-header text-center">
+                <span class="sec-badge">Exclusive System Tool</span>
+                <h2 class="section-title">Interactive Exploded Part Explorer</h2>
+                <p class="section-subtitle">
+                    Hover over high-stress nodes on our interactive industrial sewing assembly. Find exactly what you need with technical specs, catalog indexing, and real-time wear analysis.
+                </p>
+            </div>
+
+            <div class="explorer-grid">
+                
+                <!-- Graphic SVG Explorer -->
+                <div class="explorer-display glass-panel">
+                    <div class="display-overlay-status">
+                        <span class="pulse-dot green-dot"></span> LIVE PRECISION CALIBRATION MODEL: SEW-PRO V3
+                    </div>
+                    
+                    <div class="svg-wrapper">
+                        <!-- Custom Stylized Vector Sewing Machine Assembly -->
+                        <svg viewBox="0 0 800 500" width="100%" height="100%" class="sewing-machine-svg">
+                            <!-- Background Grid -->
+                            <defs>
+                                <pattern id="svg-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+                                    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(255, 255, 255, 0.03)" stroke-width="1"/>
+                                </pattern>
+                                <radialGradient id="node-glow" cx="50%" cy="50%" r="50%">
+                                    <stop offset="0%" stop-color="#ff6b00" stop-opacity="0.8"/>
+                                    <stop offset="100%" stop-color="#ff6b00" stop-opacity="0"/>
+                                </radialGradient>
+                            </defs>
+                            <rect width="100%" height="100%" fill="url(#svg-grid)" />
+                            
+                            <!-- Drawing of Industrial Sewing Machine Frame Outline in Steel White/Teal -->
+                            <!-- Arm, Head, Base -->
+                            <path d="M 150,420 L 700,420 C 730,420 730,390 730,370 L 730,180 C 730,120 680,100 630,100 L 220,100 C 180,100 170,120 170,150 L 170,300 C 170,320 180,330 200,330 L 220,330 L 220,390 Z" 
+                                  fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="4" stroke-dasharray="10 5" class="machine-chassis"/>
+                            <path d="M 130,420 L 730,420" fill="none" stroke="#2a3b5c" stroke-width="12" stroke-linecap="round"/>
+                            
+                            <!-- Internal Gears, Rods & Mechanisms (Stylized Tech Drawing) -->
+                            <line x1="220" y1="120" x2="680" y2="120" stroke="#06b6d4" stroke-width="2" stroke-opacity="0.4" stroke-dasharray="5 5"/>
+                            <circle cx="680" cy="120" r="35" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="3" class="balance-wheel"/>
+                            <path d="M 680,85 L 680,155 M 645,120 L 715,120" stroke="#06b6d4" stroke-width="2" stroke-opacity="0.3" class="balance-wheel-cross"/>
+                            
+                            <!-- Needle Bar Crank Assembly -->
+                            <line x1="220" y1="120" x2="220" y2="280" stroke="#06b6d4" stroke-width="3" stroke-opacity="0.5" id="needle-bar-line"/>
+                            
+                            <!-- Dynamic interactive nodes -->
+                            <!-- NODE 1: Needle Bar & Clamp -->
+                            <g class="interactive-node" id="node-needle-bar" data-part="needle-bar">
+                                <circle cx="220" cy="240" r="25" fill="url(#node-glow)" class="node-pulsar"/>
+                                <circle cx="220" cy="240" r="8" fill="#ff6b00" stroke="#fff" stroke-width="2" class="node-core"/>
+                                <line x1="220" y1="240" x2="290" y2="200" stroke="#ff6b00" stroke-width="2" stroke-dasharray="3 3"/>
+                                <text x="300" y="204" fill="#ff6b00" font-family="'Space Grotesk', sans-serif" font-weight="bold" font-size="12">NODE-01: NEEDLE BAR ASSEMBLY</text>
+                            </g>
+
+                            <!-- NODE 2: Presser Foot -->
+                            <g class="interactive-node" id="node-presser-foot" data-part="presser-foot">
+                                <circle cx="205" cy="320" r="25" fill="url(#node-glow)" class="node-pulsar"/>
+                                <circle cx="205" cy="320" r="8" fill="#ff6b00" stroke="#fff" stroke-width="2" class="node-core"/>
+                                <line x1="205" y1="320" x2="290" y2="340" stroke="#ff6b00" stroke-width="2" stroke-dasharray="3 3"/>
+                                <text x="300" y="344" fill="#ff6b00" font-family="'Space Grotesk', sans-serif" font-weight="bold" font-size="12">NODE-02: HEAVY DUTY PRESSER FOOT</text>
+                            </g>
+
+                            <!-- NODE 3: Rotary Hook Set -->
+                            <g class="interactive-node" id="node-rotary-hook" data-part="rotary-hook">
+                                <circle cx="220" cy="410" r="25" fill="url(#node-glow)" class="node-pulsar"/>
+                                <circle cx="220" cy="410" r="8" fill="#ff6b00" stroke="#fff" stroke-width="2" class="node-core"/>
+                                <line x1="220" y1="410" x2="290" y2="440" stroke="#ff6b00" stroke-width="2" stroke-dasharray="3 3"/>
+                                <text x="300" y="444" fill="#ff6b00" font-family="'Space Grotesk', sans-serif" font-weight="bold" font-size="12">NODE-03: ROTARY SHUTTLE HOOK</text>
+                            </g>
+
+                            <!-- NODE 4: Thread Tensioner Unit -->
+                            <g class="interactive-node" id="node-tensioner" data-part="tensioner">
+                                <circle cx="340" cy="140" r="25" fill="url(#node-glow)" class="node-pulsar"/>
+                                <circle cx="340" cy="140" r="8" fill="#ff6b00" stroke="#fff" stroke-width="2" class="node-core"/>
+                                <line x1="340" y1="140" x2="410" y2="170" stroke="#ff6b00" stroke-width="2" stroke-dasharray="3 3"/>
+                                <text x="420" y="174" fill="#ff6b00" font-family="'Space Grotesk', sans-serif" font-weight="bold" font-size="12">NODE-04: TENSION RELEASE DISC</text>
+                            </g>
+
+                            <!-- NODE 5: Thread Take-up Lever -->
+                            <g class="interactive-node" id="node-takeup" data-part="takeup">
+                                <circle cx="180" cy="170" r="25" fill="url(#node-glow)" class="node-pulsar"/>
+                                <circle cx="180" cy="170" r="8" fill="#ff6b00" stroke="#fff" stroke-width="2" class="node-core"/>
+                                <line x1="180" y1="170" x2="110" y2="200" stroke="#ff6b00" stroke-width="2" stroke-dasharray="3 3"/>
+                                <text x="10" y="215" fill="#ff6b00" font-family="'Space Grotesk', sans-serif" font-weight="bold" font-size="12">NODE-05: TAKE-UP LEVER</text>
+                            </g>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Info Console Drawer -->
+                <div class="explorer-console glass-panel">
+                    <div class="console-header">
+                        <i class="fa-solid fa-terminal text-cyan"></i>
+                        <h4>PART DIAGNOSTICS & METADATA</h4>
+                    </div>
+                    
+                    <div class="console-body" id="consoleBody">
+                        <div class="console-welcome" id="consoleWelcomeMsg">
+                            <i class="fa-solid fa-hand-pointer console-welcome-icon animate-bounce"></i>
+                            <p class="console-instruction">Click on any glowing amber node within the sewing machine schematic to analyze engineering schematics, part numbers, compatibility profiles, and live pricing metrics.</p>
+                        </div>
+                        
+                        <!-- Dynamic details display (hidden initially, shown on click) -->
+                        <div class="console-details hidden" id="consoleDetailsContainer">
+                            <div class="details-heading">
+                                <span class="tag-status" id="consolePartStatus">IN STOCK</span>
+                                <h3 id="consolePartName">Rotary Shuttle Hook Set</h3>
+                            </div>
+                            
+                            <table class="spec-table">
+                                <tr>
+                                    <td><i class="fa-solid fa-barcode text-cyan"></i> Part Number</td>
+                                    <td class="table-val text-white" id="consolePartNo">Juki 110-38759</td>
+                                </tr>
+                                <tr>
+                                    <td><i class="fa-solid fa-microchip text-cyan"></i> Material Composition</td>
+                                    <td class="table-val" id="consolePartMaterial">High-Carbon Chromium Steel (GCr15)</td>
+                                </tr>
+                                <tr>
+                                    <td><i class="fa-solid fa-shield-halved text-cyan"></i> Hardness Class</td>
+                                    <td class="table-val" id="consolePartHardness">60-62 HRC (Titanium Nitride Coated)</td>
+                                </tr>
+                                <tr>
+                                    <td><i class="fa-solid fa-compress text-cyan"></i> Industrial Tolerances</td>
+                                    <td class="table-val" id="consolePartTolerance">&lt;0.005mm deviation</td>
+                                </tr>
+                                <tr>
+                                    <td><i class="fa-solid fa-crosshairs text-cyan"></i> Brand Match</td>
+                                    <td class="table-val accent-text font-bold" id="consolePartBrand">Juki, Jack, Siruba</td>
+                                </tr>
+                            </table>
+
+                            <div class="console-pricing">
+                                <div class="price-section">
+                                    <span class="price-label">RETAIL VALUE</span>
+                                    <span class="price-value" id="consolePartPrice">$24.50</span>
+                                </div>
+                                <div class="quality-score">
+                                    <span class="score-label">WEAR RATING</span>
+                                    <div class="bar-container">
+                                        <div class="bar-fill" id="consolePartWear" style="width: 95%;"></div>
+                                    </div>
+                                    <span class="score-percentage" id="consolePartWearPercent">98% / Super High Quality</span>
+                                </div>
+                            </div>
+
+                            <div class="console-actions">
+                                <button class="btn btn-primary" id="btnConsoleAddToCart" data-id="1">
+                                    <i class="fa-solid fa-basket-shopping"></i> Add to Cart
+                                </button>
+                                <button class="btn btn-secondary" id="btnConsoleFilterCatalog">
+                                    <i class="fa-solid fa-eye"></i> View in Catalog
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Product Catalog Section -->
+        <section id="catalog" class="catalog-section">
+            <div class="section-header">
+                <span class="sec-badge">Munaff Spares Depot</span>
+                <h2 class="section-title">Precision Hardware Catalog</h2>
+                
+                <div class="catalog-meta-controls">
+                    <!-- Dynamic Search Filter Input -->
+                    <div class="search-box-filter glass-panel">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="text" id="catalogSearchInput" placeholder="Filter by part name or part number...">
+                    </div>
+                    
+                    <!-- Sorting Dropdown -->
+                    <div class="sort-box glass-panel">
+                        <i class="fa-solid fa-arrow-down-a-z"></i>
+                        <select id="catalogSortSelect">
+                            <option value="default">Default Sorting</option>
+                            <option value="price-low">Price: Low to High</option>
+                            <option value="price-high">Price: High to Low</option>
+                            <option value="popular">Most In Demands</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Categories Tabs -->
+            <div class="tabs-container">
+                <button class="tab-btn active" data-filter="all"><i class="fa-solid fa-border-all"></i> All Spares</button>
+                <button class="tab-btn" data-filter="hooks"><i class="fa-solid fa-dharmachakra"></i> Hooks & Loopers</button>
+                <button class="tab-btn" data-filter="needles"><i class="fa-solid fa-syringe"></i> Needles & Clamps</button>
+                <button class="tab-btn" data-filter="presser"><i class="fa-solid fa-ring"></i> Presser Feet & Feed Dogs</button>
+                <button class="tab-btn" data-filter="knives"><i class="fa-solid fa-scissors"></i> Knives & Blades</button>
+                <button class="tab-btn" data-filter="attachments"><i class="fa-solid fa-folder-open"></i> Folders & Binders</button>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="products-grid" id="productsGrid">
+                <!-- Products will be generated programmatically by JavaScript -->
+            </div>
+            
+            <!-- Empty Search State -->
+            <div class="empty-state hidden" id="catalogEmptyState">
+                <i class="fa-solid fa-magnifying-glass-minus empty-icon"></i>
+                <h3>No Spare Parts Match Your Search</h3>
+                <p>Try clearing your filters or search terms, or fill out our customized RFQ form to source special industrial elements.</p>
+                <button class="btn btn-secondary" id="btnClearFiltersBtn">Reset Filters</button>
+            </div>
+        </section>
+
+        <!-- Request For Quote & Bulk Orders -->
+        <section id="rfq" class="rfq-section">
+            <div class="rfq-grid">
+                
+                <div class="rfq-info">
+                    <span class="sec-badge">Global Logistics & Wholesalers</span>
+                    <h2 class="section-title">Factory Bulk Orders & RFQ Solutions</h2>
+                    <p class="rfq-desc">
+                        Are you running a large scale apparel production facility, textile mill, or sewing dealer? Munaff Sewing specializes in bulk industrial distribution.
+                    </p>
+                    
+                    <ul class="rfq-features">
+                        <li>
+                            <div class="feat-icon"><i class="fa-solid fa-truck-fast"></i></div>
+                            <div class="feat-body">
+                                <h4>Global Fast Shipping</h4>
+                                <p>Air and sea cargo shipping to key hubs across the Middle East, Southeast Asia, and South America.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="feat-icon"><i class="fa-solid fa-scale-balanced"></i></div>
+                            <div class="feat-body">
+                                <h4>Tiered Pricing Scales</h4>
+                                <p>Save up to 45% on bulk orders of rotary hooks, feed dogs, loopers, and needles.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="feat-icon"><i class="fa-solid fa-certificate"></i></div>
+                            <div class="feat-body">
+                                <h4>Custom Sourcing Assistance</h4>
+                                <p>Struggling to find vintage Singer, Pegasus, or special Kansai attachments? Our sourcing engineers can manufacture or source them directly.</p>
+                            </div>
+                        </li>
+                    </ul>
+
+                    <div class="rfq-support-card glass-panel">
+                        <i class="fa-solid fa-phone-volume support-icon animate-pulse"></i>
+                        <div>
+                            <h4>Need Immediate Sourcing Support?</h4>
+                            <p>Call or WhatsApp: <strong>+91 98450 12345</strong></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Custom Interactive RFQ Form -->
+                <div class="rfq-form-container glass-panel">
+                    <div class="form-header">
+                        <h3><i class="fa-solid fa-paper-plane"></i> Request Custom Spares Quote</h3>
+                        <p>Complete the form below to get a specialized pricing proposal within 12 hours.</p>
+                    </div>
+                    
+                    <form class="rfq-form" id="rfqForm" onsubmit="return false;">
+                        <div class="form-row">
+                            <div class="form-field">
+                                <label for="rfqName">Your Full Name <span class="required">*</span></label>
+                                <input type="text" id="rfqName" required placeholder="John Doe" class="form-input">
+                            </div>
+                            <div class="form-field">
+                                <label for="rfqCompany">Company / Factory Name</label>
+                                <input type="text" id="rfqCompany" placeholder="Apex Garments Ltd" class="form-input">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-field">
+                                <label for="rfqEmail">Business Email <span class="required">*</span></label>
+                                <input type="email" id="rfqEmail" required placeholder="purchase@factory.com" class="form-input">
+                            </div>
+                            <div class="form-field">
+                                <label for="rfqPhone">Phone / WhatsApp Number <span class="required">*</span></label>
+                                <input type="tel" id="rfqPhone" required placeholder="+1 (555) 019-2834" class="form-input">
+                            </div>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="rfqMachineModel">Target Machine Models (e.g. Juki DDL-9000B, Brother S-7300A)</label>
+                            <input type="text" id="rfqMachineModel" placeholder="Juki DDL-8700, Brother HE-800B" class="form-input">
+                        </div>
+
+                        <div class="form-field">
+                            <label for="rfqRequirements">Detail the Specific Parts & Quantities Needed <span class="required">*</span></label>
+                            <textarea id="rfqRequirements" required rows="4" placeholder="Example: 50x Rotary Hook Set (Juki 229-06550), 200x Needles Organ DPX5 14#, 10x Tailor Binders..." class="form-input"></textarea>
+                        </div>
+
+                        <div class="form-field checkbox-field">
+                            <input type="checkbox" id="rfqUrgent" class="form-checkbox">
+                            <label for="rfqUrgent"><i class="fa-solid fa-bolt text-amber"></i> This is an urgent production shutdown request</label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-submit" id="btnSubmitRFQ">
+                            <span class="normal-state"><i class="fa-solid fa-envelope-circle-check"></i> Submit Quote Inquiry</span>
+                            <span class="loading-state hidden"><i class="fa-solid fa-gear fa-spin"></i> Dispatching Inquiry...</span>
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- About Us & Factory Precision Section -->
+        <section id="about" class="about-section">
+            <div class="about-container">
+                <div class="about-image-visual">
+                    <!-- Glassmorphic Card Mocking High Precision Manufacturing -->
+                    <div class="precision-stats-panel glass-panel">
+                        <h3><i class="fa-solid fa-bezier-curve text-cyan"></i> METALLURGICAL EXCELLENCE</h3>
+                        <p>Our replacement parts undergo precise Heat Tempering and Titanium Carbon-Nitride (TiCN) coating, providing up to 3x longer lifespan compared to standard aftermarket components.</p>
+                        
+                        <div class="comparison-bar">
+                            <span class="bar-lbl">Munaff Heavy Duty Steel Spares (5,000,000 Cycles)</span>
+                            <div class="bar-progress"><div class="bar-progress-fill" style="width: 100%;"></div></div>
+                        </div>
+                        <div class="comparison-bar">
+                            <span class="bar-lbl">Standard OEM Spare Replacements (1,800,000 Cycles)</span>
+                            <div class="bar-progress"><div class="bar-progress-fill" style="width: 36%;"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-text-content">
+                    <span class="sec-badge">Established 1994</span>
+                    <h2 class="section-title">The Standard of Reliability in Garment Assemblies</h2>
+                    <p class="lead-text">
+                        For over three decades, Munaff Sewing has been a premium distributor and custom fabricator of industrial stitching solutions.
+                    </p>
+                    <p>
+                        We understand that in high-speed manufacturing environments, even a single hour of machine downtime translates to massive losses. That is why we maintain a massive ready-to-ship inventory of over 85,000 unique SKUs, ensuring that high-wear elements such as needles, loopers, thread tension parts, and automatic trimmer knives are dispatched the very same day.
+                    </p>
+                    
+                    <div class="stats-counter-grid">
+                        <div class="stat-item">
+                            <span class="stat-num" id="statSKUs">85k+</span>
+                            <span class="stat-lbl">Active Parts In Stock</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-num" id="statFactories">1,200+</span>
+                            <span class="stat-lbl">Factories Supplied</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-num" id="statShipping">45+</span>
+                            <span class="stat-lbl">Countries Shipped To</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Side-sliding Shopping Cart / Quote Panel -->
+    <div class="cart-sidebar glass-panel" id="cartSidebar">
+        <div class="cart-header">
+            <h3><i class="fa-solid fa-basket-shopping"></i> Selected Parts Inquiry</h3>
+            <button class="close-cart-btn" id="btnCloseCart"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        
+        <div class="cart-items-container" id="cartItemsList">
+            <!-- Programmatically rendered cart items -->
+            <div class="cart-empty-message" id="cartEmptyMsg">
+                <i class="fa-solid fa-cart-flatbed-suitcase empty-cart-icon"></i>
+                <p>Your shopping list is empty.</p>
+                <button class="btn btn-secondary btn-sm" id="btnShopNow">Explore Parts</button>
+            </div>
+        </div>
+
+        <div class="cart-footer hidden" id="cartFooter">
+            <div class="cart-summary-row">
+                <span>ESTIMATED PARTS SUB-TOTAL</span>
+                <span class="total-price-val" id="cartSubtotal">$0.00</span>
+            </div>
+            <p class="inquiry-hint"><i class="fa-solid fa-circle-info"></i> Adding parts builds an instant quote list. No payment is required yet.</p>
+            
+            <button class="btn btn-primary btn-block" id="btnSubmitCartInquiry">
+                <i class="fa-solid fa-share-from-square"></i> Submit Spares Inquiry List
+            </button>
+        </div>
+    </div>
+    
+    <!-- Custom Modal for Cart Submission Checkout -->
+    <div class="modal-backdrop hidden" id="modalBackdrop">
+        <div class="modal-box glass-panel animate-scale">
+            <button class="modal-close-btn" id="btnModalClose"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-icon-header">
+                <i class="fa-solid fa-circle-check text-green animate-bounce"></i>
+            </div>
+            <h2>Spares Inquiry Dispatched!</h2>
+            <p>Your stitching spares request list has been logged in our system. A Munaff Sewing technician will verify parts compatibility for your specific machine models and send a quotation invoice with courier options via email.</p>
+            
+            <div class="modal-order-summary glass-panel">
+                <h4>INQUIRY REFERENCE: <strong id="modalRefCode">MNS-2026-9812</strong></h4>
+                <p>Estimated Parts Selected: <span id="modalItemCount">3 items</span></p>
+                <p>Quote Estimate: <span id="modalEstPrice" class="accent-text font-bold">$124.00</span></p>
+            </div>
+
+            <button class="btn btn-primary btn-block" id="btnModalOk">Okay, Excellent</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-col brand-col">
+                <a href="#" class="logo">
+                    <div class="logo-icon">
+                        <i class="fa-solid fa-compass-drafting"></i>
+                    </div>
+                    <span class="logo-text">Munaff <span class="accent-text">Sewing</span></span>
+                </a>
+                <p class="footer-brand-desc">
+                    Global precision hardware and accessories engineered for the commercial stitching, garment manufacturing, and apparel trade.
+                </p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Product Categories</h4>
+                <ul class="footer-links">
+                    <li><a href="#catalog" class="cat-filter-shortcut" data-type="hooks">Rotary Hook Sets</a></li>
+                    <li><a href="#catalog" class="cat-filter-shortcut" data-type="hooks">Industrial Loopers</a></li>
+                    <li><a href="#catalog" class="cat-filter-shortcut" data-type="presser">Feed Dogs & Plates</a></li>
+                    <li><a href="#catalog" class="cat-filter-shortcut" data-type="needles">Organ & Schmetz Needles</a></li>
+                    <li><a href="#catalog" class="cat-filter-shortcut" data-type="attachments">Folders & Hemmer Attachments</a></li>
+                    <li><a href="#catalog" class="cat-filter-shortcut" data-type="knives">Cutting Machine Blades</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Compatible Brands</h4>
+                <ul class="footer-links">
+                    <li><a href="#catalog">Juki Genuine Equivalents</a></li>
+                    <li><a href="#catalog">Brother Spare Spares</a></li>
+                    <li><a href="#catalog">Jack Automation Parts</a></li>
+                    <li><a href="#catalog">Pegasus Overlock Items</a></li>
+                    <li><a href="#catalog">Singer Industrial Elements</a></li>
+                    <li><a href="#catalog">Eastman Cloth Cutters</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col contact-col">
+                <h4>Contact Depot</h4>
+                <ul class="footer-contacts">
+                    <li>
+                        <i class="fa-solid fa-map-location-dot"></i>
+                        <span>Plot 42, Heavy Industrial Area, Phase-II, Bengaluru, Karnataka, India - 560058</span>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>sales@munaffsewing.com</span>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-phone"></i>
+                        <span>+91 98450 12345 / +91 80 2839 0011</span>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-truck-ramp-box"></i>
+                        <span>Mon - Sat: 9:00 AM - 7:00 PM</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-bottom-container">
+                <p>&copy; 2026 Munaff Sewing. All rights reserved. Precision replacements are equivalent high-quality parts.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Site Map</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Main JavaScript Code -->
+    <script src="app.js"></script>
+</body>
+</html>
